@@ -1,0 +1,5 @@
+{
+  "name": "TCM Thermo-Diagnosis AI",
+  "description": "An advanced medical diagnostic interface for Traditional Chinese Medicine (TCM) based on acupoint temperature analysis and gradient calculations as specified in technical reports.",
+  "requestFramePermissions": []
+}
